@@ -6,7 +6,7 @@
 
 ;;;;
 ;;;; Created       : ...                        by Harold Carr.
-;;;; Last Modified : 2026 Aug 10 (Mon) 11:44:16 by Harold Carr.
+;;;; Last Modified : 2026 Dec 02 (Wed) 18:09:43 by Harold Carr.
 ;;;;
 
 ;;; Code:
@@ -65,6 +65,7 @@
 (hc-gptel-make-ollama "local" "qwen3.5:35b")
 (hc-gptel-make-ollama "local" "qwen3.6:27b-coding-nvfp4")
 (hc-gptel-make-ollama "local" "qwen3.6:35b")
+(hc-gptel-make-ollama "local" "qwen3.8:27b-q4_K_M")
 
 (gptel-make-openai "OpenAI"
   :key "PASTE KEY HERE" ;; TODO : get from .authinfo
