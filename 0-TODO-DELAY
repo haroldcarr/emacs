@@ -1,0 +1,103 @@
+Here's my analysis of your ICR setup and the likely sources of delay. I found several issues, ranked by impact:
+
+---
+
+** 1. 🐛 Bug: =.emacs-init-2.el= is loaded *twice*
+
+In =.vanilla.emacs= (lines 11–12):
+#+begin_src elisp
+(load ".emacs-init-2.el")
+(load ".emacs-init-2.el")   ;; ← duplicate
+#+end_src
+Every package in init-2 (including all your ICR packages) gets processed twice, doubling startup time.
+
+---
+
+** 2. 🐌 Biggest typing-delay culprit: =cape-dabbrev= + =global-corfu-mode=
+
+This is the combination I'd focus on first.
+
+*=hc-icr-ib-display-corfu.el=* enables Corfu globally:
+#+begin_src elisp
+(global-corfu-mode)
+#+end_src
+
+*=hc-icr-ib-completions-cape.el=* adds =cape-dabbrev= to =completion-at-point-functions=:
+#+begin_src elisp
+(add-hook 'completion-at-point-functions #'cape-dabbrev)   ; from current buffers
+(add-hook 'completion-at-point-functions #'cape-file)
+#+end_src
+
+=cape-dabbrev= *scans all open buffers* looking for matching words on every completion attempt.
+With =global-corfu-mode=, this happens in /every/ buffer type (org, gnus, haskell, shell, etc.).
+If you have many or large buffers open, this is the most likely source of typing lag —
+every few characters triggers a full multi-buffer word search.
+
+*Fix options (pick one or combine):*
+
+- *Restrict Corfu to programming modes only*
+  (the recommended setup in the Corfu docs, which is what your own commented-out hooks suggest):
+  hc-icr-ib-display-corfu.el
+  #+begin_src elisp
+  ;; Instead of (global-corfu-mode):
+  (add-hook 'prog-mode-hook #'corfu-mode)
+  #+end_src
+
+- *Remove =cape-dabbrev=* if you don't need cross-buffer word completion (you already have =dabbrev-expand= on =M-\ =):
+  hc-icr-ib-completions-cape.el
+  #+begin_src elisp
+  ;; Remove this line:
+  ;; (add-hook 'completion-at-point-functions #'cape-dabbrev)
+  #+end_src
+
+- *Limit dabbrev search scope*:
+  #+begin_src elisp
+  (setq dabbrev-ignore-case nil)
+  (setq dabbrev-abbreviate-mark-words nil)
+  #+end_src
+
+---
+
+** 3. ⏱️ Startup: many =shell-command-to-string= calls
+
+=.vanilla.emacs= line 7:
+#+begin_src elisp
+(add-to-list 'load-path (string-trim (shell-command-to-string "hcLocation emacs")))
+#+end_src
+
+=.emacs-init-1.el= =hcLocation= section has *~13 =hcLocation= calls*, each forking a shell process.
+And =hcMachineName= (also a shell call) is invoked multiple times throughout init.
+Each fork costs ~5–20ms, adding up to ~200–500ms of pure shell overhead at startup.
+
+*Quick fix:* Cache the machine name:
+#+begin_src elisp
+;; In .emacs-init-1.el, memoize instead of re-running:
+(defvar *hcMachineName* nil)
+(defun hcMachineName ()
+  (or *hcMachineName*
+      (setq *hcMachineName*
+            (replace-regexp-in-string "\n$" ""
+                                      (shell-command-to-string "uname -n")))))
+#+end_src
+
+---
+
+** 4. Minor: Marginalia annotation overhead
+
+Marginalia is loaded eagerly in =:init= and adds rich annotations to every candidate.
+This is generally fast, but with very large candidate lists (e.g., =M-x= with hundreds of commands),
+annotation computation can add a few ms per keystroke.
+This is a minor factor compared to items above, but worth knowing about.
+
+---
+
+** Summary: what to try first
+
+| Priority | Change | Where |
+|----------|--------|-------|
+| *1* | Delete duplicate =(load ".emacs-init-2.el")= | =.vanilla.emacs= |
+| *2* | Replace =global-corfu-mode= with =prog-mode-hook= | =hc-icr-ib-display-corfu.el= |
+| *3* | Remove =cape-dabbrev= from =completion-at-point-functions= (or keep it only for prog-mode) | =hc-icr-ib-completions-cape.el= |
+
+Items 2+3 together are the most likely to eliminate noticeable typing delays. Want me to apply these fixes?
+

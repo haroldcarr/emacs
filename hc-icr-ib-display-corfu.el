@@ -36,7 +36,11 @@
   ;; Recommended: Enable Corfu globally.  Recommended since many modes provide
   ;; Capfs and Dabbrev can be used globally (M-/).  See also the customization
   ;; variable `global-corfu-modes' to exclude certain modes.
-  (global-corfu-mode)
+  ;; (global-corfu-mode)
+
+  ;; *Restrict Corfu to programming modes only*
+  ;; Instead of (global-corfu-mode):
+  (add-hook 'prog-mode-hook #'corfu-mode)
 
   ;; Enable optional extension modes:
   ;; (corfu-history-mode)

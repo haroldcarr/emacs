@@ -429,6 +429,9 @@ during unsafe operations like interning symbols on file open."
   (global-set-key "\M-\ " 'dabbrev-expand)
   (global-set-key "\C-z"  'dabbrev-expand)) ; when all else fails
 
+(setq dabbrev-ignore-case nil)
+(setq dabbrev-abbreviate-mark-words nil)
+
 (global-set-key "\C-c\C-k" 'describe-char)
 
 ;; ------------------------------------------------------------------------------

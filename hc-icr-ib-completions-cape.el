@@ -25,7 +25,7 @@
   ;; used by `completion-at-point'.  The order of the functions matters, the
   ;; first function returning a result wins.  Note that the list of buffer-local
   ;; completion functions takes precedence over the global list.
-  (add-hook 'completion-at-point-functions #'cape-dabbrev)      ; from current buffers
+  ;;(add-hook 'completion-at-point-functions #'cape-dabbrev)    ; from current buffers
   ;;(add-hook 'completion-at-point-functions #'cape-dictionary) ; from a dictionary file
   (add-hook 'completion-at-point-functions #'cape-file)         ; file paths
   ;;(add-hook 'completion-at-point-functions #cape-emoji)       ; what it says

@@ -8,6 +8,6 @@
 
 (load ".emacs-init-1.el")
 (load ".emacs-init-2.el")
-(load ".emacs-init-2.el")
+(load ".emacs-init-3.el")
 
 ;;; .vanilla.emacs ends here
