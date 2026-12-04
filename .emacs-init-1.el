@@ -375,8 +375,9 @@ during unsafe operations like interning symbols on file open."
 
 ;; https://github.com/emacs-mirror/emacs/commit/881be95cddcab3cf37373678002c35334c177c97
 (hc-setopt package-review-policy t)
-(hc-setopt package-review-diff-command
-           '("git" "diff" "--no-index" "--color=never" "--diff-filter=d"))
+;; bug in emacs 31.1
+;;(hc-setopt package-review-diff-command
+;;           '("git" "diff" "--no-index" "--color=never" "--diff-filter=d"))
 
 ;; ------------------------------------------------------------------------------
 (hcSection "Beans")
