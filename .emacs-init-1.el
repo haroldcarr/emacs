@@ -1,3 +1,4 @@
+;;;                                            -*- lexical-binding: t; -*-
 ;;; Commentary:
 
 ;;  1. LOAD personal leim-list.el (in load-path)

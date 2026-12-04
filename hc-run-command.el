@@ -1,10 +1,10 @@
-;;; hc-run-command --- Summary
+;;; hc-run-command --- Summary -*- lexical-binding: t; -*-
 
 ;;; Commentary:
 
 ;;;;
 ;;;; Created       : a long time ago ...        by Harold Carr.
-;;;; Last Modified : 2021 Nov 02 (Tue) 17:53:05 by Harold Carr.
+;;;; Last Modified : 2026 Dec 04 (Fri) 11:23:59 by Harold Carr.
 ;;;;
 
 ;;; Code:

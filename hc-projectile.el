@@ -1,4 +1,4 @@
-;;; hc-projectile --- init file         -*- mode: emacs-lisp -*-
+;;; hc-projectile --- init file         -*- lexical-binding: t; -*-
 
 ;;; Commentary:
 

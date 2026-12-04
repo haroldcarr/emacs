@@ -1,10 +1,10 @@
-;;; hc-haskell --- Summary
+;;; hc-haskell --- Summary -*- lexical-binding: t; -*-
 
 ;;; Commentary:
 
 ;;;;
 ;;;; Created       : ...                        by Harold Carr.
-;;;; Last Modified : 2023 Jul 18 (Tue) 18:41:14 by Harold Carr.
+;;;; Last Modified : 2026 Dec 04 (Fri) 11:25:18 by Harold Carr.
 ;;;;
 
 ;;; Code:

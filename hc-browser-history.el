@@ -1,4 +1,4 @@
-;; https://github.com/agzam/browser-hist.el/
+;; https://github.com/agzam/browser-hist.el/ -*- lexical-binding: t; -*-
 
 (use-package browser-hist
 ;;  :init

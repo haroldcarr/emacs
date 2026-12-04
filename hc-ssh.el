@@ -1,4 +1,4 @@
-;;; hc-ssh.el --- Support for remote logins using ssh.
+;;; hc-ssh.el --- Support for remote logins using ssh. -*- lexical-binding: t; -*-
 ;;; HC : used by hc-sync <-------------
 
 ;; Copyright (C) 1996, 97, 98, 2001, Noah S. Friedman

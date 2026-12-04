@@ -1,4 +1,4 @@
-;; read this (and the blog it points to)
+;; read this (and the blog it points to) -*- lexical-binding: t; -*-
 ;; https://www.unwoundstack.com/blog/switching-emacs-themes.html
 
 (defun hc-disable-all-themes ()

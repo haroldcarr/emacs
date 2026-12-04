@@ -1,10 +1,10 @@
-;;; hc-timestamp --- File timestamps (from Glickstein's _GNU Emacs Extensions_).
+;;; hc-timestamp --- File timestamps (from Glickstein's _GNU Emacs Extensions_). -*- lexical-binding: t; -*-
 
 ;;; Commentary:
 
 ;;;;
 ;;;; Created       : 1997 Jul 02 (Wed) 00:28:06 by Harold Carr.
-;;;; Last Modified : 2022 Apr 26 (Tue) 20:10:34 by Harold Carr.
+;;;; Last Modified : 2026 Dec 04 (Fri) 11:24:38 by Harold Carr.
 ;;;;
 
 ;;; Code:

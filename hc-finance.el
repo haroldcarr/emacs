@@ -1,4 +1,4 @@
-;;; hc-finance --- Summary
+;;; hc-finance --- Summary -*- lexical-binding: t; -*-
 
 ;;; Commentary:
 
@@ -6,7 +6,7 @@
 
 ;;;;
 ;;;; Created       : 2026 Jan 12 (Mon) 16:34:37 by Harold Carr.
-;;;; Last Modified : 2026 Jan 14 (Wed) 16:52:32 by Harold Carr.
+;;;; Last Modified : 2026 Dec 04 (Fri) 11:24:31 by Harold Carr.
 ;;;;
 
 ;;; Code:

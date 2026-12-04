@@ -1,4 +1,4 @@
-;;; hc-mode-line --- my powerline
+;;; hc-mode-line --- my powerline -*- lexical-binding: t; -*-
 
 ;;; Commentary:
 

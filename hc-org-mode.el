@@ -1,4 +1,4 @@
-;;; hc-org-mode --- hc init Org Mode
+;;; hc-org-mode --- hc init Org Mode -*- lexical-binding: t; -*-
 
 ;;; Commentary:
 

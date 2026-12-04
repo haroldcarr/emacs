@@ -1,10 +1,10 @@
-;;; hc-pinboard-pick --- Summary
+;;; hc-pinboard-pick --- Summary -*- lexical-binding: t; -*-
 
 ;;; Commentary:
 
 ;;;;
 ;;;; Created       : ...                        by Harold Carr.
-;;;; Last Modified : 2026 Apr 07 (Tue) 20:45:28 by Harold Carr.
+;;;; Last Modified : 2026 Dec 04 (Fri) 11:24:13 by Harold Carr.
 ;;;;
 
 ;;; Code:

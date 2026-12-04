@@ -1,10 +1,10 @@
-;;; hc-lsp --- Summary
+;;; hc-lsp --- Summary -*- lexical-binding: t; -*-
 
 ;;; Commentary:
 
 ;;;;
 ;;;; Created       : ...                        by Harold Carr.
-;;;; Last Modified : 2026 Jun 23 (Tue) 18:59:45 by Harold Carr.
+;;;; Last Modified : 2026 Dec 04 (Fri) 11:25:40 by Harold Carr.
 ;;;;
 
 ;;; Code:

@@ -1,4 +1,4 @@
-1;;; hc-dir-tree.el --- Summry dir-tree
+;;; hc-dir-tree.el --- Summary               -*- lexical-binding: t; -*-
 
 ;;; Commentary:
 

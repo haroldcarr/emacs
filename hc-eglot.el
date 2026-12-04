@@ -1,10 +1,10 @@
-;;; hc-eglot --- Summary
+;;; hc-eglot --- Summary -*- lexical-binding: t; -*-
 
 ;;; Commentary:
 
 ;;;;
 ;;;; Created       : 2023 Mar 08 (Wed) 10:34:09 by Harold Carr.
-;;;; Last Modified : 2023 Sep 27 (Wed) 08:00:45 by Harold Carr.
+;;;; Last Modified : 2026 Dec 04 (Fri) 11:25:44 by Harold Carr.
 ;;;;
 
 ;;; Code:

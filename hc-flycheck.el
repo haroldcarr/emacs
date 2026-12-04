@@ -1,10 +1,10 @@
-;;; hc-flycheck --- Summary
+;;; hc-flycheck --- Summary -*- lexical-binding: t; -*-
 
 ;;; Commentary:
 
 ;;;;
 ;;;; Created       : ...                        by Harold Carr.
-;;;; Last Modified : 2023 Jul 18 (Tue) 18:37:51 by Harold Carr.
+;;;; Last Modified : 2026 Dec 04 (Fri) 11:25:22 by Harold Carr.
 ;;;;
 
 ;;; Code:

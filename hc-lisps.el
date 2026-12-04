@@ -1,4 +1,4 @@
-;;; hc-lisps --- init lisps
+;;; hc-lisps --- init lisps -*- lexical-binding: t; -*-
 
 ;;; Commentary:
 

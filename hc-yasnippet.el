@@ -1,4 +1,4 @@
-;;; hc-yasnippet --- -*- mode: emacs-lisp -*-
+;;; hc-yasnippet --- -*- lexical-binding: t; -*-
 
 ;;; Commentary:
 
