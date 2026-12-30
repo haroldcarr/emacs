@@ -1,3 +1,11 @@
+My emacs config lives in many files in /Users/carr/.sync/.esync/emacs
+The starting point is the file .vanilla.emacs
+Emacs has delays after typing a character.  I'm trying to find out why.
+Below is what you found before.  I have fixed most of what you suggested.
+I also updated to emacs version 31.1.
+However, I still have delays.
+Please look at all my config files and find sources of delay.
+
 Here's my analysis of your ICR setup and the likely sources of delay. I found several issues, ranked by impact:
 
 ---
