@@ -18,6 +18,38 @@
 ;; 15. RUN window-setup-hook                                                                    (Emacs 27+)
 ;; 16. RUN server-start (daemon)
 
+;; ------------------------------------------------------------------------------
+
+;; Emacs startup with ~/.emacs and ~/.emacs.d
+
+;; "emacs" at command line : startup sequence:
+
+;; 1. Set user-emacs-directory to ~/.emacs.d/.
+;; 2. Load ~/.emacs.d/early-init.el, if it exists.
+;; 3. Initialize the package system (package.el).
+;; 4. Load the site-wide startup file (site-start.el), if present.
+;; 5. Load your personal init file, searching in this order:
+;;    - ~/.emacs
+;;    - ~/.emacs.el
+;;    - ~/.emacs.d/init.el
+;; 6. Run after-init-hook.
+;; 7. Process remaining command-line arguments.
+;; 8. Run emacs-startup-hook.
+
+;; Only the first personal init file found is loaded.
+
+;; In a legacy setup:
+
+;; - ~/.emacs.d/early-init.el is loaded.
+;; - ~/.emacs is loaded.
+;; - ~/.emacs.d/init.el is ignored.
+;; - ~/.emacs.d/ remains the directory for packages and other Emacs data.
+
+;; Verify selected files:
+;;   C-h v user-init-file
+;;   C-h v early-init-file
+;;   C-h v user-emacs-directory
+
 ;;; Code:
 
 (defvar hc-emacs "hcev")
